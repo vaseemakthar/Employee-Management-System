@@ -1,0 +1,71 @@
+{
+  "employees": [
+    {
+      "name": "Arun Kumar",
+      "email": "arun@gmail.com",
+      "department": "Engineering",
+      "role": "Frontend Developer",
+      "status": "Active",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Priya Sharma",
+      "email": "priya@gmail.com",
+      "department": "HR",
+      "role": "HR Manager",
+      "status": "Inactive"
+    },
+    {
+      "id": "3",
+      "name": "Vaseem",
+      "email": "vaseem@gmail.com",
+      "department": "Marketing",
+      "role": "Marketing Executive",
+      "status": "Active"
+    },
+    {
+      "name": "Hashwalth Quincy",
+      "email": "hashwalth@gmail.com",
+      "department": "Finance",
+      "role": "Accountant",
+      "status": "Active",
+      "id": "DJvqGimueYg"
+    },
+    {
+      "name": "Vijay",
+      "email": "vijay@gmail.com",
+      "department": "IT",
+      "role": "Testing",
+      "status": "Active",
+      "id": "T5D9YR1aO9E"
+    }
+  ],
+  "departments": [
+    {
+      "name": "Engineering",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "HR"
+    },
+    {
+      "id": "3",
+      "name": "Finance"
+    },
+    {
+      "id": "4",
+      "name": "Marketing"
+    },
+    {
+      "name": "IT",
+      "id": "Mtg0-kHRso4"
+    },
+    {
+      "name": "Customer Service",
+      "id": "KTxw-LWnhUM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
