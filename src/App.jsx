@@ -1,3 +1,4 @@
+
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
@@ -7,25 +8,31 @@ import Departments from "./pages/Departments";
 import Reports from "./pages/Reports";
 
 function App() {
-
   return (
-   <BrowserRouter>
-      <div className="flex min-h-screen bg-gray-100">
+    <BrowserRouter>
+      <div className="min-h-screen bg-gray-100">
+
+        {/* Fixed Sidebar */}
         <Sidebar />
 
-        <div className="flex-1">
+        {/* Main Content */}
+        <div className="ml-64 min-h-screen flex flex-col">
+
           <Header />
 
-          <Routes>
-            <Route path="/" element={<Dashboard />} />
-            <Route path="/employees" element={<Employees />} />
-            <Route path="/departments" element={<Departments />} />
-            <Route path="/reports" element={<Reports />} />
-          </Routes>
+          <main className="flex-1">
+            <Routes>
+              <Route path="/" element={<Dashboard />} />
+              <Route path="/employees" element={<Employees />} />
+              <Route path="/departments" element={<Departments />} />
+              <Route path="/reports" element={<Reports />} />
+            </Routes>
+          </main>
+
         </div>
       </div>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;

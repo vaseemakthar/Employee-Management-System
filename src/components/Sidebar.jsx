@@ -1,15 +1,14 @@
+
 import { NavLink } from "react-router-dom";
-import { FileText } from "lucide-react";
 
 function Sidebar() {
   return (
-    <aside className="w-64 min-h-screen bg-slate-900 text-white p-5">
+    <aside className="fixed top-0 left-0 w-64 h-screen bg-slate-900 text-white p-5 overflow-y-auto">
       <h1 className="text-2xl font-bold mb-10">
         EMS
       </h1>
 
       <nav className="space-y-4">
-
         <NavLink
           to="/"
           className={({ isActive }) =>
@@ -46,17 +45,15 @@ function Sidebar() {
         <NavLink
           to="/reports"
           className={({ isActive }) =>
-             isActive
+            isActive
               ? "block text-blue-400 font-semibold"
               : "block text-slate-300 hover:text-white"
-          
           }
         >
-          <span>Reports</span>
-       </NavLink>
-        
-        <p className="text-slate-300">Settings</p>
+          Reports
+        </NavLink>
 
+        <p className="text-slate-300">Settings</p>
       </nav>
     </aside>
   );

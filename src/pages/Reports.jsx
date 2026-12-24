@@ -166,14 +166,14 @@ function Reports() {
           disabled={filteredEmployees.length === 0}
           className="bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white px-5 py-2.5 rounded-lg font-medium shadow-sm transition"
         >
-          Export CSV ↓
+          Export CSV ↓  
         </button>
       </div>
 
-      {/* Department Filter and Search */}
-<div className="bg-white border border-slate-200 rounded-xl p-5 mb-6 shadow-sm">
+    {/* Department Filter and Search */}
+    <div className="bg-white border border-slate-200 rounded-xl p-5 mb-6 shadow-sm">
 
-  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
 
     {/* Department Filter */}
     <div>
