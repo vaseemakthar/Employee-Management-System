@@ -1,46 +1,246 @@
 {
   "employees": [
-    {
-      "name": "Arun Kumar",
-      "email": "arun@gmail.com",
-      "department": "Engineering",
-      "role": "Frontend Developer",
-      "status": "Active",
-      "id": "1"
-    },
-    {
-      "id": "2",
-      "name": "Priya Sharma",
-      "email": "priya@gmail.com",
-      "department": "HR",
-      "role": "HR Manager",
-      "status": "Inactive"
-    },
-    {
-      "id": "3",
-      "name": "Vaseem",
-      "email": "vaseem@gmail.com",
-      "department": "Marketing",
-      "role": "Marketing Executive",
-      "status": "Active"
-    },
-    {
-      "name": "Hashwalth Quincy",
-      "email": "hashwalth@gmail.com",
-      "department": "Finance",
-      "role": "Accountant",
-      "status": "Active",
-      "id": "DJvqGimueYg"
-    },
-    {
-      "name": "Vijay",
-      "email": "vijay@gmail.com",
-      "department": "IT",
-      "role": "Testing",
-      "status": "Active",
-      "id": "T5D9YR1aO9E"
-    }
-  ],
+  {
+    "name": "Arun Kumar",
+    "email": "arun@gmail.com",
+    "department": "Engineering",
+    "role": "Frontend Developer",
+    "status": "Active",
+    "id": "1"
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "email": "priya@gmail.com",
+    "department": "HR",
+    "role": "HR Manager",
+    "status": "Inactive"
+  },
+  {
+    "id": "3",
+    "name": "Vaseem",
+    "email": "vaseem@gmail.com",
+    "department": "Marketing",
+    "role": "Marketing Executive",
+    "status": "Active"
+  },
+  {
+    "name": "Hashwalth Quincy",
+    "email": "hashwalth@gmail.com",
+    "department": "Finance",
+    "role": "Accountant",
+    "status": "Active",
+    "id": "DJvqGimueYg"
+  },
+  {
+    "name": "Vijay",
+    "email": "vijay@gmail.com",
+    "department": "Customer Service",
+    "role": "Testing",
+    "status": "Active",
+    "id": "T5D9YR1aO9E"
+  },
+  {
+    "name": "Toshiro",
+    "email": "toshi@gmail.com",
+    "department": "IT",
+    "role": "Senior Associate",
+    "status": "Active",
+    "id": "l4IbZOXRd_A"
+  },
+  {
+    "id": "7",
+    "name": "Rahul Verma",
+    "email": "rahul@gmail.com",
+    "department": "Engineering",
+    "role": "Backend Developer",
+    "status": "Active"
+  },
+  {
+    "id": "8",
+    "name": "Sneha Reddy",
+    "email": "sneha@gmail.com",
+    "department": "HR",
+    "role": "HR Executive",
+    "status": "Active"
+  },
+  {
+    "id": "9",
+    "name": "Karthik Raj",
+    "email": "karthik@gmail.com",
+    "department": "Engineering",
+    "role": "Full Stack Developer",
+    "status": "Inactive"
+  },
+  {
+    "id": "10",
+    "name": "Ananya Gupta",
+    "email": "ananya@gmail.com",
+    "department": "Marketing",
+    "role": "Digital Marketing Specialist",
+    "status": "Active"
+  },
+  {
+    "id": "11",
+    "name": "Sanjay Kumar",
+    "email": "sanjay@gmail.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "status": "Active"
+  },
+  {
+    "id": "12",
+    "name": "Divya Nair",
+    "email": "divya@gmail.com",
+    "department": "IT",
+    "role": "System Administrator",
+    "status": "Inactive"
+  },
+  {
+    "id": "13",
+    "name": "Mohammed Irfan",
+    "email": "irfan@gmail.com",
+    "department": "Customer Service",
+    "role": "Support Executive",
+    "status": "Active"
+  },
+  {
+    "id": "14",
+    "name": "Meera Krishnan",
+    "email": "meera@gmail.com",
+    "department": "Engineering",
+    "role": "UI/UX Developer",
+    "status": "Active"
+  },
+  {
+    "id": "15",
+    "name": "Arjun Menon",
+    "email": "arjun@gmail.com",
+    "department": "Finance",
+    "role": "Accountant",
+    "status": "Inactive"
+  },
+  {
+    "id": "16",
+    "name": "Kavya Iyer",
+    "email": "kavya@gmail.com",
+    "department": "HR",
+    "role": "Recruitment Specialist",
+    "status": "Active"
+  },
+  {
+    "id": "17",
+    "name": "Rohit Singh",
+    "email": "rohit@gmail.com",
+    "department": "Marketing",
+    "role": "SEO Specialist",
+    "status": "Active"
+  },
+  {
+    "id": "18",
+    "name": "Nithya Raj",
+    "email": "nithya@gmail.com",
+    "department": "IT",
+    "role": "IT Support Engineer",
+    "status": "Active"
+  },
+  {
+    "id": "19",
+    "name": "Aditya Rao",
+    "email": "aditya@gmail.com",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "status": "Inactive"
+  },
+  {
+    "id": "20",
+    "name": "Pooja Mehta",
+    "email": "pooja@gmail.com",
+    "department": "Customer Service",
+    "role": "Customer Success Executive",
+    "status": "Active"
+  },
+  {
+    "id": "21",
+    "name": "Harish Kumar",
+    "email": "harish@gmail.com",
+    "department": "Finance",
+    "role": "Senior Accountant",
+    "status": "Active"
+  },
+  {
+    "id": "22",
+    "name": "Swetha Lakshmi",
+    "email": "swetha@gmail.com",
+    "department": "HR",
+    "role": "HR Coordinator",
+    "status": "Inactive"
+  },
+  {
+    "id": "23",
+    "name": "Manoj Prasad",
+    "email": "manoj@gmail.com",
+    "department": "Engineering",
+    "role": "QA Engineer",
+    "status": "Active"
+  },
+  {
+    "id": "24",
+    "name": "Aishwarya S",
+    "email": "aishwarya@gmail.com",
+    "department": "Marketing",
+    "role": "Content Strategist",
+    "status": "Active"
+  },
+  {
+    "id": "25",
+    "name": "Surya Prakash",
+    "email": "surya@gmail.com",
+    "department": "IT",
+    "role": "Network Engineer",
+    "status": "Inactive"
+  },
+  {
+    "id": "26",
+    "name": "Neha Kapoor",
+    "email": "neha@gmail.com",
+    "department": "Customer Service",
+    "role": "Support Manager",
+    "status": "Active"
+  },
+  {
+    "id": "27",
+    "name": "Praveen Kumar",
+    "email": "praveen@gmail.com",
+    "department": "Engineering",
+    "role": "DevOps Engineer",
+    "status": "Active"
+  },
+  {
+    "id": "28",
+    "name": "Lakshmi Devi",
+    "email": "lakshmi@gmail.com",
+    "department": "Finance",
+    "role": "Payroll Specialist",
+    "status": "Active"
+  },
+  {
+    "id": "29",
+    "name": "Akash Patel",
+    "email": "akash@gmail.com",
+    "department": "HR",
+    "role": "Talent Acquisition Executive",
+    "status": "Active"
+  },
+  {
+    "id": "30",
+    "name": "Monisha R",
+    "email": "monisha@gmail.com",
+    "department": "Engineering",
+    "role": "React Developer",
+    "status": "Inactive"
+  }
+],
   "departments": [
     {
       "name": "Engineering",

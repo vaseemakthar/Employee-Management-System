@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Dashboard from "./pages/Dashboard";
 import Employees from "./pages/Employees";
 import Departments from "./pages/Departments";
+import Reports from "./pages/Reports";
 
 function App() {
 
@@ -19,6 +20,7 @@ function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/employees" element={<Employees />} />
             <Route path="/departments" element={<Departments />} />
+            <Route path="/reports" element={<Reports />} />
           </Routes>
         </div>
       </div>

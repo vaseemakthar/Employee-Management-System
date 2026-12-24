@@ -1,4 +1,5 @@
 import { NavLink } from "react-router-dom";
+import { FileText } from "lucide-react";
 
 function Sidebar() {
   return (
@@ -41,6 +42,18 @@ function Sidebar() {
         >
           Departments
         </NavLink>
+
+        <NavLink
+          to="/reports"
+          className={({ isActive }) =>
+             isActive
+              ? "block text-blue-400 font-semibold"
+              : "block text-slate-300 hover:text-white"
+          
+          }
+        >
+          <span>Reports</span>
+       </NavLink>
         
         <p className="text-slate-300">Settings</p>
 

@@ -3,7 +3,7 @@ function Header() {
   return (
     <header className="bg-white shadow-sm p-5 flex justify-between items-center">
       <h2 className="text-xl font-semibold text-gray-800">
-        Dashboard
+        Sonic Tech.io
       </h2>
 
       <div className="flex items-center gap-3">
