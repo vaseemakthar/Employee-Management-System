@@ -8,6 +8,8 @@ import Settings from "./pages/Settings";
 import PublicRoute from "./components/PublicRoute";
 import ProtectedRoute from "./components/ProtectedRoute";
 import MainLayout from "./components/MainLayout";
+import ForgotPassword from "./pages/ForgotPassword";
+import Register from "./pages/Register";
 
 function App() {
   return (
@@ -16,6 +18,8 @@ function App() {
         {/* Public Route */}
         <Route element={<PublicRoute />}>
           <Route path="/login" element={<Login />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/register" element={<Register />} />
         </Route>
 
         {/* Protected Routes */}

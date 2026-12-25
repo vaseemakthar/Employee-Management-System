@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link  } from "react-router-dom";
 import { Users, Mail, Lock, Eye, EyeOff } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 
@@ -140,6 +140,7 @@ function Login() {
 
               <button
                 type="button"
+                onClick={() => navigate("/forgot-password")}
                 className="text-sm text-blue-600 hover:text-blue-800 font-medium"
               >
                 Forgot Password?
@@ -154,6 +155,16 @@ function Login() {
                 >
                 {isLoading ? "Signing in..." : "Sign In"}
             </button>
+
+            <p className="text-center text-sm text-slate-500 mt-6">
+                Don't have an account?{" "}
+                <Link
+                    to="/register"
+                    className="text-blue-600 hover:text-blue-800 font-semibold"
+                >
+                    Sign Up
+                </Link>
+            </p>
 
           </form>
 
