@@ -302,7 +302,7 @@ function Reports() {
                 )
               )
             ) : (
-              <p className="text-center text-slate-400 py-8">
+              <p className="text-center text-slate-400 py-8 mt-29">
                 No department data available.
               </p>
             )}

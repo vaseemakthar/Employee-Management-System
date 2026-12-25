@@ -1,5 +1,7 @@
 
+
 function Header() {
+
   return (
     <header className="bg-white shadow-sm p-5 flex justify-between items-center">
       <h2 className="text-xl font-semibold text-gray-800">

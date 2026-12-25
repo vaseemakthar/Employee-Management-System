@@ -250,7 +250,7 @@ function Departments() {
               >
                 {/* Department Details */}
                 <div>
-                  <h2 className="break-words text-lg font-semibold text-slate-800">
+                  <h2 className="wrap-break-word text-lg font-semibold text-slate-800">
                     {department.name}
                   </h2>
 
