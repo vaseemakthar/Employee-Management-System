@@ -63,7 +63,16 @@ function Sidebar() {
           Reports
         </NavLink>
 
-        <p className="text-slate-300">Settings</p>
+        <NavLink
+          to="/settings"
+          className={({ isActive }) =>
+            isActive
+              ? "block text-blue-400 font-semibold"
+              : "block text-slate-300 hover:text-white"
+          }
+        >
+          Settings
+        </NavLink>
       </nav>
 
       <button

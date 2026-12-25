@@ -8,23 +8,30 @@ function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
+  const [error, setError] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
   const { login } = useAuth();
 
   const navigate = useNavigate();
 
- const handleLogin = (e) => {
-  e.preventDefault();
+    const handleLogin = (e) => {
+        e.preventDefault();
+        setError("");
+        setIsLoading(true);
 
-  const success = login(email, password);
+        const success = login(email, password);
 
-  if (success) {
-    navigate("/");
-  } else {
-    alert("Invalid email or password!");
-  }
-};
+        if (success) {
+            navigate("/");
+        } else {
+            setError("Invalid email or password!");
+            setIsLoading(false);
+        }
+    };
+
 
   return (
+    
     <div className="min-h-screen bg-slate-100 flex items-center justify-center p-5">
 
       <div className="w-full max-w-md">
@@ -101,6 +108,7 @@ function Login() {
                   className="w-full pl-10 pr-12 py-3 border border-slate-300 rounded-lg outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
                 />
 
+
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
@@ -113,6 +121,11 @@ function Login() {
                   )}
                 </button>
               </div>
+               {error && (
+                    <p className="text-red-500 text-sm mt-2">
+                        {error}
+                    </p>
+                )}
             </div>
 
             {/* Remember Me */}
@@ -135,10 +148,11 @@ function Login() {
 
             {/* Login Button */}
             <button
-              type="submit"
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition shadow-md shadow-blue-200"
-            >
-              Sign In
+                type="submit"
+                disabled={isLoading}
+                className="w-full bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white py-3 rounded-lg font-semibold transition shadow-md shadow-blue-200"
+                >
+                {isLoading ? "Signing in..." : "Sign In"}
             </button>
 
           </form>
@@ -152,5 +166,6 @@ function Login() {
     </div>
   );
 }
+
 
 export default Login;

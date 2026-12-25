@@ -4,6 +4,7 @@ import Dashboard from "./pages/Dashboard";
 import Employees from "./pages/Employees";
 import Departments from "./pages/Departments";
 import Reports from "./pages/Reports";
+import Settings from "./pages/Settings";
 import PublicRoute from "./components/PublicRoute";
 import ProtectedRoute from "./components/ProtectedRoute";
 import MainLayout from "./components/MainLayout";
@@ -24,6 +25,7 @@ function App() {
             <Route path="/employees" element={<Employees />} />
             <Route path="/departments" element={<Departments />} />
             <Route path="/reports" element={<Reports />} />
+            <Route path="/settings" element={<Settings/>} />
           </Route>
         </Route>
       </Routes>
