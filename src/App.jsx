@@ -10,11 +10,16 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import MainLayout from "./components/MainLayout";
 import ForgotPassword from "./pages/ForgotPassword";
 import Register from "./pages/Register";
+import ResetPassword from "./pages/ResetPassword";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route
+          path="/reset-password/:token"
+          element={<ResetPassword />}
+       />
         {/* Public Route */}
         <Route element={<PublicRoute />}>
           <Route path="/login" element={<Login />} />

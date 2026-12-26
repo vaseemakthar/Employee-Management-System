@@ -2,25 +2,33 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Mail, ArrowLeft, KeyRound } from "lucide-react";
+import { forgotPassword } from "../services/authApi";
 
 function ForgotPassword() {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+
     setError("");
     setMessage("");
 
     if (!email.trim()) {
       setError("Please enter your email address.");
       return;
-    }   
+    }
 
-    setMessage(
-      "If an account exists with this email, password reset instructions will be sent."
-    );
+    try {
+      const data = await forgotPassword(email);
+      setMessage(data.message);
+    } catch (error) {
+      setError(
+        error.response?.data?.message ||
+        "Unable to process your request."
+      );
+    }
   };
 
   return (
