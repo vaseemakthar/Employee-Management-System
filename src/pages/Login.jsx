@@ -14,20 +14,23 @@ function Login() {
 
   const navigate = useNavigate();
 
-    const handleLogin = (e) => {
-        e.preventDefault();
-        setError("");
-        setIsLoading(true);
+    
+  const handleLogin = async (e) => {
+    e.preventDefault();
 
-        const success = login(email, password);
+    setError("");
+    setIsLoading(true);
 
-        if (success) {
-            navigate("/");
-        } else {
-            setError("Invalid email or password!");
-            setIsLoading(false);
-        }
-    };
+    try {
+      await login(email, password);
+      navigate("/");
+    } catch (error) {
+      setError(error.message);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
 
 
   return (

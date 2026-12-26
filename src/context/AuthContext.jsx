@@ -1,31 +1,52 @@
 
 import { createContext, useContext, useState } from "react";
+import { loginUser } from "../services/authApi";
 
 const AuthContext = createContext();
 
 export function AuthProvider({ children }) {
-  const [isAuthenticated, setIsAuthenticated] = useState(
-    () => localStorage.getItem("isAuthenticated") === "true"
+  const [token, setToken] = useState(
+    () => localStorage.getItem("token")
   );
 
-  const login = (email, password) => {
-    if (email === "admin@gmail.com" && password === "admin123") {
-      localStorage.setItem("isAuthenticated", "true");
-      setIsAuthenticated(true);
-      return true;
-    }
+  const [user, setUser] = useState(() => {
+    const savedUser = localStorage.getItem("user");
+    return savedUser ? JSON.parse(savedUser) : null;
+  });
 
-    return false;
+  const isAuthenticated = Boolean(token);
+
+  // Login
+  const login = async (email, password) => {
+    try {
+      const data = await loginUser({ email, password });
+
+      localStorage.setItem("token", data.token);
+      localStorage.setItem("user", JSON.stringify(data.user));
+
+      setToken(data.token);
+      setUser(data.user);
+
+      return true;
+    } catch (error) {
+      throw new Error(
+        error.response?.data?.message || "Login failed"
+      );
+    }
   };
 
+  // Logout
   const logout = () => {
-    localStorage.removeItem("isAuthenticated");
-    setIsAuthenticated(false);
+    localStorage.removeItem("token");
+    localStorage.removeItem("user");
+
+    setToken(null);
+    setUser(null);
   };
 
   return (
     <AuthContext.Provider
-      value={{ isAuthenticated, login, logout }}
+      value={{ isAuthenticated, user, token, login, logout }}
     >
       {children}
     </AuthContext.Provider>

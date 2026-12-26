@@ -16,7 +16,7 @@ function ForgotPassword() {
     if (!email.trim()) {
       setError("Please enter your email address.");
       return;
-    }
+    }   
 
     setMessage(
       "If an account exists with this email, password reset instructions will be sent."

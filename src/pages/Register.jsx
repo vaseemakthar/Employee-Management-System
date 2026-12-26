@@ -1,7 +1,7 @@
-
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Users, User, Mail, Lock } from "lucide-react";
+import { registerUser } from "../services/authApi";
 
 function Register() {
   const [name, setName] = useState("");
@@ -9,16 +9,46 @@ function Register() {
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
 
-  const handleRegister = (e) => {
-    e.preventDefault();
+  const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
 
-    if (password !== confirmPassword) {
-      alert("Passwords do not match!");
-      return;
-    }
+  const navigate = useNavigate();
 
-    alert("Registration UI is working!");
-  };
+ const handleRegister = async (e) => {
+  e.preventDefault();
+
+  setError("");
+  setSuccess("");
+
+  if (password !== confirmPassword) {
+    setError("Passwords do not match!");
+    return;
+  }
+
+  setIsLoading(true);
+
+  try {
+    const data = await registerUser({
+      name,
+      email,
+      password,
+    });
+
+    setSuccess(data.message);
+
+    setTimeout(() => {
+      navigate("/login");
+    }, 1500);
+
+  } catch (error) {
+    setError(
+      error.response?.data?.message || "Registration failed!"
+    );
+  } finally {
+    setIsLoading(false);
+  }
+};
 
   return (
     <div className="min-h-screen bg-slate-100 flex items-center justify-center p-5">
@@ -134,12 +164,25 @@ function Register() {
               </div>
             </div>
 
+            {error && (
+              <p className="text-red-500 text-sm mb-4">
+                {error}
+              </p>
+            )}
+
+            {success && (
+              <p className="text-green-600 text-sm mb-4">
+                {success}
+              </p>
+            )}
+
             {/* Register Button */}
             <button
               type="submit"
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition shadow-md shadow-blue-200"
+              disabled={isLoading}
+              className="w-full bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white py-3 rounded-lg font-semibold transition shadow-md shadow-blue-200"
             >
-              Create Account
+              {isLoading ? "Creating Account..." : "Create Account"}
             </button>
 
           </form>
