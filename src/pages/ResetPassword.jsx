@@ -10,7 +10,7 @@ function ResetPassword() {
 
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
-  const [error, setError] = useState("");
+  const [error, setError] = useState(""); 
   const [message, setMessage] = useState("");
   const [isLoading, setIsLoading] = useState(false);
 

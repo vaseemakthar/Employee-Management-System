@@ -188,7 +188,7 @@ return (
           >
             <option>DD/MM/YYYY</option>
             <option>MM/DD/YYYY</option>
-            <option>YYYY-MM-DD</option>
+            <option>YYYY/MM/DD</option>
           </select>
         </div>
       </div>
